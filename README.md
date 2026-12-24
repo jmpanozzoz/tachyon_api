@@ -366,4 +366,6 @@ Upcoming:
 
 ---
 
+Created and maintained by [Juan Manuel Panozzo Zenere](https://juanpanozzo.dev). Read why the Cython engine was removed: [English](https://juanpanozzo.dev/en/notes/tachyon-cython/) · [Español](https://juanpanozzo.dev/notes/tachyon-cython/).
+
 *Built with 💜 by developers, for developers*
